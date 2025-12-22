@@ -4,8 +4,8 @@
 
 실시간 세션 데이터를 분석하여 구매 확률을 예측하고, 이탈 방지 전략을 제시하는 AI 대시보드 솔루션입니다.
 
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.28%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.52%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 
@@ -172,7 +172,7 @@ SKN22-2nd-1Team/
 ```
 
 ## 🛠 Tech Stack
-**Language:** Python 3.9+
+**Language:** Python 3.12+
 
 **Framework:** Streamlit
 
