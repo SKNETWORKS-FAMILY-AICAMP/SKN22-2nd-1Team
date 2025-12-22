@@ -267,5 +267,3 @@ SKN22-2nd-1Team/
 | **문승준** | **엄형은** | **이병재** | **최정환** | **황하령** |
 | :---: | :---: | :---: | :---: | :---: |
 | [![GitHub](https://img.shields.io/badge/GitHub-fleshflamer-181717?style=flat&logo=github&logoColor=white)](https://github.com/fleshflamer-commits) | [![GitHub](https://img.shields.io/badge/GitHub-DJAeun-181717?style=flat&logo=github&logoColor=white)](https://github.com/DJAeun) | [![GitHub](https://img.shields.io/badge/GitHub-PracLee-181717?style=flat&logo=github&logoColor=white)](https://github.com/PracLee) | [![GitHub](https://img.shields.io/badge/GitHub-hwany--ai-181717?style=flat&logo=github&logoColor=white)](https://github.com/hwany-ai) | [![GitHub](https://img.shields.io/badge/GitHub-harry1749-181717?style=flat&logo=github&logoColor=white)](https://github.com/harry1749) ||
-
-
